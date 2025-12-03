@@ -1,4 +1,3 @@
-// controllers/smsController.js
 const SmsCode = require("../models/SmsCode");
 const crypto = require("crypto");
 const { sendSMS } = require("../utils/twilio");
